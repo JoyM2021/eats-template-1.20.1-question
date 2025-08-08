@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "eats",
+	"version": "${version}",
+	"name": "Eats",
+	"description": "This is a mod that lets you with full hunger bar",
+	"authors": [
+		"AveryM21"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/eats/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.avery.eats.Eats"
+		],
+		"client": [
+			"net.avery.eats.EatsClient"
+		],
+		"fabric-datagen": [
+			"net.avery.eats.EatsDataGenerator"
+		]
+	},
+	"mixins": [
+		"eats.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
